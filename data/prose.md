@@ -300,21 +300,11 @@ Moderniserade en komplex angular 1-frontend och höjde testtäckning och kodstan
 
 ### en
 
-Assisted in building state-of-the-art E2E testing framework with a small highly skilled team, enabling rapid engineering iteration. Other duties mostly consisted of working as a full-stack engineer on the site improvements team, developing various features for over 30 sites in multiple languages and cultures.
+Assisted in building state-of-the-art E2E testing framework, built on Selenium WebDriver, with a small highly skilled team, enabling rapid engineering iteration. Other duties mostly consisted of working as a full-stack engineer on the site improvements team, developing various features for over 30 sites in multiple languages and cultures.
 
 ### sv
 
-Hjälpte till att bygga ett toppmodernt E2E-testramverk med ett litet, mycket kompetent team, vilket möjliggjorde snabb iteration. Övriga uppgifter bestod mest av att arbeta som fullstackutvecklare i teamet för sajtförbättringar och utveckla olika funktioner för mer än 30 sajter på flera språk och i flera kulturer.
-
-# role.thg-senior.highlights
-
-### en
-
-- The E2E framework was built on Selenium WebDriver.
-
-### sv
-
-- E2E-ramverket byggdes på Selenium WebDriver.
+Hjälpte till att bygga ett toppmodernt E2E-testramverk, byggt på Selenium WebDriver, med ett litet, mycket kompetent team, vilket möjliggjorde snabb teknisk iteration. Övriga uppgifter bestod mest av att arbeta som fullstackutvecklare i teamet för sajtförbättringar och utveckla olika funktioner för mer än 30 sajter på flera språk och i flera kulturer.
 
 # role.bbc-senior.summary
 

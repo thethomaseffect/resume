@@ -1512,8 +1512,8 @@
       "logo": "images/logos/bbc.png",
       "url": "https://www.bbc.com",
       "location": {
-        "en": "United Kingdom",
-        "sv": "Storbritannien"
+        "en": "Belfast, United Kingdom",
+        "sv": "Belfast, Storbritannien"
       },
       "featured": true,
       "roles": [

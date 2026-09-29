@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-08T09:18:15.730Z",
+  "generatedAt": "2026-09-29T12:07:35.294Z",
   "person": {
     "name": "Thomas Geraghty",
     "location": {
@@ -1096,15 +1096,10 @@
             "cicd"
           ],
           "summary": {
-            "en": "Assisted in building state-of-the-art E2E testing framework with a small highly skilled team, enabling rapid engineering iteration. Other duties mostly consisted of working as a full-stack engineer on the site improvements team, developing various features for over 30 sites in multiple languages and cultures.",
-            "sv": "Hjälpte till att bygga ett toppmodernt E2E-testramverk med ett litet, mycket kompetent team, vilket möjliggjorde snabb iteration. Övriga uppgifter bestod mest av att arbeta som fullstackutvecklare i teamet för sajtförbättringar och utveckla olika funktioner för mer än 30 sajter på flera språk och i flera kulturer."
+            "en": "Assisted in building state-of-the-art E2E testing framework, built on Selenium WebDriver, with a small highly skilled team, enabling rapid engineering iteration. Other duties mostly consisted of working as a full-stack engineer on the site improvements team, developing various features for over 30 sites in multiple languages and cultures.",
+            "sv": "Hjälpte till att bygga ett toppmodernt E2E-testramverk, byggt på Selenium WebDriver, med ett litet, mycket kompetent team, vilket möjliggjorde snabb teknisk iteration. Övriga uppgifter bestod mest av att arbeta som fullstackutvecklare i teamet för sajtförbättringar och utveckla olika funktioner för mer än 30 sajter på flera språk och i flera kulturer."
           },
-          "highlights": [
-            {
-              "en": "The E2E framework was built on Selenium WebDriver.",
-              "sv": "E2E-ramverket byggdes på Selenium WebDriver."
-            }
-          ],
+          "highlights": [],
           "current": false,
           "durationMonths": 19,
           "duration": {
@@ -1147,8 +1142,8 @@
       "logo": "images/logos/bbc.png",
       "url": "https://www.bbc.com",
       "location": {
-        "en": "United Kingdom",
-        "sv": "Storbritannien"
+        "en": "Belfast, United Kingdom",
+        "sv": "Belfast, Storbritannien"
       },
       "featured": true,
       "roles": [
