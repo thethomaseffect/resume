@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-29T12:07:35.294Z",
+  "generatedAt": "2026-10-07T08:49:49.307Z",
   "person": {
     "name": "Thomas Geraghty",
     "location": {
@@ -36,20 +36,20 @@
       "sv": "Jag har bott i Sverige i 4 år nu, men jag anser inte att min svenska är på en acceptabel nivå för att arbeta, så jag är bara intresserad av roller där enbart engelska räcker. Min arbetsetik är att jag gillar att arbeta snabbt och leverera lösningar som är högkvalitativa utan att vara överdesignade, i ett team där alla strävar efter att vara så bra de kan. Min ideala tjänst är en där jag kan ge allt till mitt hantverk och samtidigt behålla en hälsosam balans mellan arbete och fritid. Jag har erfarenhet av att leda team, så om det uppstår en tidskritisk situation och ingen annan tar täten är jag beredd att ta kommandot. Detta bör ge en god bild av om jag är en bra kulturell matchning för ert företag.\n\nJag är främst intresserad av on-prem-roller i Stockholm, både visstidsavtal och tillsvidareanställningar. Jag är också villig att flytta tillfälligt för visstidsavtal, förutsatt att arbetsgivaren täcker de nödvändiga kostnaderna och arrangemangen.\n\nJag är tillgänglig omgående. Utanför arbetet tycker jag om att skriva fiktion, gå på olika bokklubbar och spela brädspel."
     },
     "date": {
-      "en": "September 2026",
-      "sv": "september 2026"
+      "en": "October 2026",
+      "sv": "oktober 2026"
     }
   },
   "downloads": {
     "resume": {
-      "en": "CV_Thomas_Geraghty_2026_September.pdf",
-      "sv": "CV_Thomas_Geraghty_2026_September_SV.pdf",
-      "enExtras": "CV_Thomas_Geraghty_2026_September_Extras.pdf",
-      "svExtras": "CV_Thomas_Geraghty_2026_September_SV_Extras.pdf"
+      "en": "CV_Thomas_Geraghty_2026_October.pdf",
+      "sv": "CV_Thomas_Geraghty_2026_October_SV.pdf",
+      "enExtras": "CV_Thomas_Geraghty_2026_October_Extras.pdf",
+      "svExtras": "CV_Thomas_Geraghty_2026_October_SV_Extras.pdf"
     },
     "coverLetter": {
-      "en": "Cover_Letter_Thomas_Geraghty_2026_September.pdf",
-      "sv": "Cover_Letter_Thomas_Geraghty_2026_September_SV.pdf"
+      "en": "Cover_Letter_Thomas_Geraghty_2026_October.pdf",
+      "sv": "Cover_Letter_Thomas_Geraghty_2026_October_SV.pdf"
     }
   },
   "workRights": {
@@ -112,10 +112,10 @@
       "start": "2013-06",
       "end": "2014-06",
       "current": false,
-      "durationMonths": 12,
+      "durationMonths": 13,
       "duration": {
-        "en": "1 year",
-        "sv": "1 år"
+        "en": "1 yr 1 mo",
+        "sv": "1 år 1 mån"
       }
     },
     {
@@ -131,10 +131,10 @@
       "start": "2014-06",
       "end": "2014-11",
       "current": false,
-      "durationMonths": 5,
+      "durationMonths": 6,
       "duration": {
-        "en": "5 months",
-        "sv": "5 mån"
+        "en": "6 months",
+        "sv": "6 mån"
       }
     },
     {
@@ -150,10 +150,10 @@
       "start": "2015-02",
       "end": "2016-09",
       "current": false,
-      "durationMonths": 19,
+      "durationMonths": 20,
       "duration": {
-        "en": "1 yr 7 mo",
-        "sv": "1 år 7 mån"
+        "en": "1 yr 8 mo",
+        "sv": "1 år 8 mån"
       }
     },
     {
@@ -169,10 +169,10 @@
       "start": "2016-10",
       "end": "2018-05",
       "current": false,
-      "durationMonths": 19,
+      "durationMonths": 20,
       "duration": {
-        "en": "1 yr 7 mo",
-        "sv": "1 år 7 mån"
+        "en": "1 yr 8 mo",
+        "sv": "1 år 8 mån"
       }
     },
     {
@@ -188,10 +188,10 @@
       "start": "2018-05",
       "end": "2020-09",
       "current": false,
-      "durationMonths": 28,
+      "durationMonths": 29,
       "duration": {
-        "en": "2 yr 4 mo",
-        "sv": "2 år 4 mån"
+        "en": "2 yr 5 mo",
+        "sv": "2 år 5 mån"
       }
     },
     {
@@ -207,10 +207,10 @@
       "start": "2022-03",
       "end": null,
       "current": true,
-      "durationMonths": 54,
+      "durationMonths": 56,
       "duration": {
-        "en": "4 yr 6 mo",
-        "sv": "4 år 6 mån"
+        "en": "4 yr 8 mo",
+        "sv": "4 år 8 mån"
       }
     }
   ],
@@ -295,20 +295,20 @@
             }
           ],
           "current": false,
-          "durationMonths": 3,
+          "durationMonths": 4,
           "duration": {
-            "en": "3 months",
-            "sv": "3 mån"
+            "en": "4 months",
+            "sv": "4 mån"
           }
         }
       ],
       "start": "2026-01",
       "end": "2026-04",
       "current": false,
-      "durationMonths": 3,
+      "durationMonths": 4,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       },
       "skills": [
         "typescript",
@@ -407,20 +407,20 @@
             }
           ],
           "current": false,
-          "durationMonths": 4,
+          "durationMonths": 5,
           "duration": {
-            "en": "4 months",
-            "sv": "4 mån"
+            "en": "5 months",
+            "sv": "5 mån"
           }
         }
       ],
       "start": "2025-04",
       "end": "2025-08",
       "current": false,
-      "durationMonths": 4,
+      "durationMonths": 5,
       "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
+        "en": "5 months",
+        "sv": "5 mån"
       },
       "skills": [
         "microservices",
@@ -491,20 +491,20 @@
           },
           "highlights": [],
           "current": false,
-          "durationMonths": 1,
+          "durationMonths": 2,
           "duration": {
-            "en": "1 month",
-            "sv": "1 mån"
+            "en": "2 months",
+            "sv": "2 mån"
           }
         }
       ],
       "start": "2024-12",
       "end": "2025-01",
       "current": false,
-      "durationMonths": 1,
+      "durationMonths": 2,
       "duration": {
-        "en": "1 month",
-        "sv": "1 mån"
+        "en": "2 months",
+        "sv": "2 mån"
       },
       "skills": [
         "svelte",
@@ -553,20 +553,20 @@
           },
           "highlights": [],
           "current": false,
-          "durationMonths": 15,
+          "durationMonths": 16,
           "duration": {
-            "en": "1 yr 3 mo",
-            "sv": "1 år 3 mån"
+            "en": "1 yr 4 mo",
+            "sv": "1 år 4 mån"
           }
         }
       ],
       "start": "2023-08",
       "end": "2024-11",
       "current": false,
-      "durationMonths": 15,
+      "durationMonths": 16,
       "duration": {
-        "en": "1 yr 3 mo",
-        "sv": "1 år 3 mån"
+        "en": "1 yr 4 mo",
+        "sv": "1 år 4 mån"
       },
       "skills": []
     },
@@ -617,20 +617,20 @@
           },
           "highlights": [],
           "current": false,
-          "durationMonths": 16,
+          "durationMonths": 17,
           "duration": {
-            "en": "1 yr 4 mo",
-            "sv": "1 år 4 mån"
+            "en": "1 yr 5 mo",
+            "sv": "1 år 5 mån"
           }
         }
       ],
       "start": "2022-03",
       "end": "2023-07",
       "current": false,
-      "durationMonths": 16,
+      "durationMonths": 17,
       "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
+        "en": "1 yr 5 mo",
+        "sv": "1 år 5 mån"
       },
       "skills": [
         "typescript",
@@ -692,20 +692,20 @@
           },
           "highlights": [],
           "current": false,
-          "durationMonths": 16,
+          "durationMonths": 17,
           "duration": {
-            "en": "1 yr 4 mo",
-            "sv": "1 år 4 mån"
+            "en": "1 yr 5 mo",
+            "sv": "1 år 5 mån"
           }
         }
       ],
       "start": "2020-10",
       "end": "2022-02",
       "current": false,
-      "durationMonths": 16,
+      "durationMonths": 17,
       "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
+        "en": "1 yr 5 mo",
+        "sv": "1 år 5 mån"
       },
       "skills": [
         "nextjs",
@@ -779,10 +779,10 @@
             }
           ],
           "current": false,
-          "durationMonths": 8,
+          "durationMonths": 9,
           "duration": {
-            "en": "8 months",
-            "sv": "8 mån"
+            "en": "9 months",
+            "sv": "9 mån"
           }
         },
         {
@@ -839,20 +839,20 @@
             }
           ],
           "current": false,
-          "durationMonths": 11,
+          "durationMonths": 12,
           "duration": {
-            "en": "11 months",
-            "sv": "11 mån"
+            "en": "1 year",
+            "sv": "1 år"
           }
         }
       ],
       "start": "2019-02",
       "end": "2020-09",
       "current": false,
-      "durationMonths": 19,
+      "durationMonths": 21,
       "duration": {
-        "en": "1 yr 7 mo",
-        "sv": "1 år 7 mån"
+        "en": "1 yr 9 mo",
+        "sv": "1 år 9 mån"
       },
       "skills": [
         "nodejs",
@@ -934,20 +934,20 @@
           },
           "highlights": [],
           "current": false,
-          "durationMonths": 3,
+          "durationMonths": 4,
           "duration": {
-            "en": "3 months",
-            "sv": "3 mån"
+            "en": "4 months",
+            "sv": "4 mån"
           }
         }
       ],
       "start": "2018-09",
       "end": "2018-12",
       "current": false,
-      "durationMonths": 3,
+      "durationMonths": 4,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       },
       "skills": [
         "nodejs",
@@ -1023,20 +1023,20 @@
           },
           "highlights": [],
           "current": false,
-          "durationMonths": 4,
+          "durationMonths": 5,
           "duration": {
-            "en": "4 months",
-            "sv": "4 mån"
+            "en": "5 months",
+            "sv": "5 mån"
           }
         }
       ],
       "start": "2018-05",
       "end": "2018-09",
       "current": false,
-      "durationMonths": 4,
+      "durationMonths": 5,
       "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
+        "en": "5 months",
+        "sv": "5 mån"
       },
       "skills": [
         "angularjs",
@@ -1101,20 +1101,20 @@
           },
           "highlights": [],
           "current": false,
-          "durationMonths": 19,
+          "durationMonths": 20,
           "duration": {
-            "en": "1 yr 7 mo",
-            "sv": "1 år 7 mån"
+            "en": "1 yr 8 mo",
+            "sv": "1 år 8 mån"
           }
         }
       ],
       "start": "2016-10",
       "end": "2018-05",
       "current": false,
-      "durationMonths": 19,
+      "durationMonths": 20,
       "duration": {
-        "en": "1 yr 7 mo",
-        "sv": "1 år 7 mån"
+        "en": "1 yr 8 mo",
+        "sv": "1 år 8 mån"
       },
       "skills": [
         "javascript",
@@ -1189,20 +1189,20 @@
           },
           "highlights": [],
           "current": false,
-          "durationMonths": 16,
+          "durationMonths": 17,
           "duration": {
-            "en": "1 yr 4 mo",
-            "sv": "1 år 4 mån"
+            "en": "1 yr 5 mo",
+            "sv": "1 år 5 mån"
           }
         }
       ],
       "start": "2015-05",
       "end": "2016-09",
       "current": false,
-      "durationMonths": 16,
+      "durationMonths": 17,
       "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
+        "en": "1 yr 5 mo",
+        "sv": "1 år 5 mån"
       },
       "skills": [
         "nodejs",
@@ -1272,20 +1272,20 @@
           },
           "highlights": [],
           "current": false,
-          "durationMonths": 3,
+          "durationMonths": 4,
           "duration": {
-            "en": "3 months",
-            "sv": "3 mån"
+            "en": "4 months",
+            "sv": "4 mån"
           }
         }
       ],
       "start": "2015-02",
       "end": "2015-05",
       "current": false,
-      "durationMonths": 3,
+      "durationMonths": 4,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       },
       "skills": [
         "cpp",
@@ -1354,20 +1354,20 @@
             }
           ],
           "current": false,
-          "durationMonths": 5,
+          "durationMonths": 6,
           "duration": {
-            "en": "5 months",
-            "sv": "5 mån"
+            "en": "6 months",
+            "sv": "6 mån"
           }
         }
       ],
       "start": "2014-06",
       "end": "2014-11",
       "current": false,
-      "durationMonths": 5,
+      "durationMonths": 6,
       "duration": {
-        "en": "5 months",
-        "sv": "5 mån"
+        "en": "6 months",
+        "sv": "6 mån"
       },
       "skills": [
         "java",
@@ -1454,20 +1454,20 @@
             }
           ],
           "current": false,
-          "durationMonths": 12,
+          "durationMonths": 13,
           "duration": {
-            "en": "1 year",
-            "sv": "1 år"
+            "en": "1 yr 1 mo",
+            "sv": "1 år 1 mån"
           }
         }
       ],
       "start": "2013-06",
       "end": "2014-06",
       "current": false,
-      "durationMonths": 12,
+      "durationMonths": 13,
       "duration": {
-        "en": "1 year",
-        "sv": "1 år"
+        "en": "1 yr 1 mo",
+        "sv": "1 år 1 mån"
       },
       "skills": [
         "javascript",
@@ -1529,12 +1529,12 @@
       "category": "devops",
       "tier": "core",
       "rank": 8,
-      "months": 105,
-      "years": 8.8,
+      "months": 113,
+      "years": 9.4,
       "ratio": 1,
       "duration": {
-        "en": "8 yr 9 mo",
-        "sv": "8 år 9 mån"
+        "en": "9 yr 5 mo",
+        "sv": "9 år 5 mån"
       }
     },
     {
@@ -1547,12 +1547,12 @@
       "category": "language",
       "tier": "core",
       "rank": 1,
-      "months": 100,
-      "years": 8.3,
-      "ratio": 0.9523809523809523,
+      "months": 108,
+      "years": 9,
+      "ratio": 0.9557522123893806,
       "duration": {
-        "en": "8 yr 4 mo",
-        "sv": "8 år 4 mån"
+        "en": "9 years",
+        "sv": "9 år"
       }
     },
     {
@@ -1565,12 +1565,12 @@
       "category": "runtime",
       "tier": "core",
       "rank": 2,
-      "months": 100,
-      "years": 8.3,
-      "ratio": 0.9523809523809523,
+      "months": 108,
+      "years": 9,
+      "ratio": 0.9557522123893806,
       "duration": {
-        "en": "8 yr 4 mo",
-        "sv": "8 år 4 mån"
+        "en": "9 years",
+        "sv": "9 år"
       }
     },
     {
@@ -1583,12 +1583,12 @@
       "category": "frontend",
       "tier": "core",
       "rank": 4,
-      "months": 96,
-      "years": 8,
-      "ratio": 0.9142857142857143,
+      "months": 103,
+      "years": 8.6,
+      "ratio": 0.911504424778761,
       "duration": {
-        "en": "8 years",
-        "sv": "8 år"
+        "en": "8 yr 7 mo",
+        "sv": "8 år 7 mån"
       }
     },
     {
@@ -1601,12 +1601,12 @@
       "category": "devops",
       "tier": "core",
       "rank": 11,
-      "months": 81,
-      "years": 6.8,
-      "ratio": 0.7714285714285715,
+      "months": 89,
+      "years": 7.4,
+      "ratio": 0.7876106194690266,
       "duration": {
-        "en": "6 yr 9 mo",
-        "sv": "6 år 9 mån"
+        "en": "7 yr 5 mo",
+        "sv": "7 år 5 mån"
       }
     },
     {
@@ -1619,12 +1619,12 @@
       "category": "frontend",
       "tier": "core",
       "rank": 5,
-      "months": 77,
-      "years": 6.4,
-      "ratio": 0.7333333333333333,
+      "months": 83,
+      "years": 6.9,
+      "ratio": 0.7345132743362832,
       "duration": {
-        "en": "6 yr 5 mo",
-        "sv": "6 år 5 mån"
+        "en": "6 yr 11 mo",
+        "sv": "6 år 11 mån"
       }
     },
     {
@@ -1637,30 +1637,12 @@
       "category": "quality",
       "tier": "also",
       "rank": 1000,
-      "months": 77,
-      "years": 6.4,
-      "ratio": 0.7333333333333333,
+      "months": 81,
+      "years": 6.8,
+      "ratio": 0.7168141592920354,
       "duration": {
-        "en": "6 yr 5 mo",
-        "sv": "6 år 5 mån"
-      }
-    },
-    {
-      "id": "aws",
-      "label": {
-        "en": "AWS",
-        "sv": "AWS"
-      },
-      "icon": "amazonaws",
-      "category": "cloud",
-      "tier": "core",
-      "rank": 6,
-      "months": 61,
-      "years": 5.1,
-      "ratio": 0.580952380952381,
-      "duration": {
-        "en": "5 yr 1 mo",
-        "sv": "5 år 1 mån"
+        "en": "6 yr 9 mo",
+        "sv": "6 år 9 mån"
       }
     },
     {
@@ -1673,12 +1655,30 @@
       "category": "devops",
       "tier": "core",
       "rank": 7,
-      "months": 61,
-      "years": 5.1,
-      "ratio": 0.580952380952381,
+      "months": 67,
+      "years": 5.6,
+      "ratio": 0.5929203539823009,
       "duration": {
-        "en": "5 yr 1 mo",
-        "sv": "5 år 1 mån"
+        "en": "5 yr 7 mo",
+        "sv": "5 år 7 mån"
+      }
+    },
+    {
+      "id": "aws",
+      "label": {
+        "en": "AWS",
+        "sv": "AWS"
+      },
+      "icon": "amazonaws",
+      "category": "cloud",
+      "tier": "core",
+      "rank": 6,
+      "months": 66,
+      "years": 5.5,
+      "ratio": 0.584070796460177,
+      "duration": {
+        "en": "5 yr 6 mo",
+        "sv": "5 år 6 mån"
       }
     },
     {
@@ -1691,12 +1691,12 @@
       "category": "devops",
       "tier": "also",
       "rank": 1000,
-      "months": 50,
-      "years": 4.2,
-      "ratio": 0.47619047619047616,
+      "months": 56,
+      "years": 4.7,
+      "ratio": 0.49557522123893805,
       "duration": {
-        "en": "4 yr 2 mo",
-        "sv": "4 år 2 mån"
+        "en": "4 yr 8 mo",
+        "sv": "4 år 8 mån"
       }
     },
     {
@@ -1709,9 +1709,45 @@
       "category": "language",
       "tier": "core",
       "rank": 0,
+      "months": 56,
+      "years": 4.7,
+      "ratio": 0.49557522123893805,
+      "duration": {
+        "en": "4 yr 8 mo",
+        "sv": "4 år 8 mån"
+      }
+    },
+    {
+      "id": "rest",
+      "label": {
+        "en": "REST APIs",
+        "sv": "REST-API:er"
+      },
+      "icon": null,
+      "category": "backend",
+      "tier": "core",
+      "rank": 10,
+      "months": 51,
+      "years": 4.3,
+      "ratio": 0.45132743362831856,
+      "duration": {
+        "en": "4 yr 3 mo",
+        "sv": "4 år 3 mån"
+      }
+    },
+    {
+      "id": "docker-compose",
+      "label": {
+        "en": "Docker Compose",
+        "sv": "Docker Compose"
+      },
+      "icon": "docker",
+      "category": "devops",
+      "tier": "also",
+      "rank": 1000,
       "months": 50,
       "years": 4.2,
-      "ratio": 0.47619047619047616,
+      "ratio": 0.4424778761061947,
       "duration": {
         "en": "4 yr 2 mo",
         "sv": "4 år 2 mån"
@@ -1727,48 +1763,12 @@
       "category": "quality",
       "tier": "core",
       "rank": 17,
-      "months": 47,
-      "years": 3.9,
-      "ratio": 0.44761904761904764,
+      "months": 50,
+      "years": 4.2,
+      "ratio": 0.4424778761061947,
       "duration": {
-        "en": "3 yr 11 mo",
-        "sv": "3 år 11 mån"
-      }
-    },
-    {
-      "id": "rest",
-      "label": {
-        "en": "REST APIs",
-        "sv": "REST-API:er"
-      },
-      "icon": null,
-      "category": "backend",
-      "tier": "core",
-      "rank": 10,
-      "months": 47,
-      "years": 3.9,
-      "ratio": 0.44761904761904764,
-      "duration": {
-        "en": "3 yr 11 mo",
-        "sv": "3 år 11 mån"
-      }
-    },
-    {
-      "id": "docker-compose",
-      "label": {
-        "en": "Docker Compose",
-        "sv": "Docker Compose"
-      },
-      "icon": "docker",
-      "category": "devops",
-      "tier": "also",
-      "rank": 1000,
-      "months": 45,
-      "years": 3.8,
-      "ratio": 0.42857142857142855,
-      "duration": {
-        "en": "3 yr 9 mo",
-        "sv": "3 år 9 mån"
+        "en": "4 yr 2 mo",
+        "sv": "4 år 2 mån"
       }
     },
     {
@@ -1781,9 +1781,45 @@
       "category": "frontend",
       "tier": "core",
       "rank": 3,
+      "months": 45,
+      "years": 3.8,
+      "ratio": 0.39823008849557523,
+      "duration": {
+        "en": "3 yr 9 mo",
+        "sv": "3 år 9 mån"
+      }
+    },
+    {
+      "id": "express",
+      "label": {
+        "en": "Express",
+        "sv": "Express"
+      },
+      "icon": "express",
+      "category": "backend",
+      "tier": "also",
+      "rank": 1000,
       "months": 41,
       "years": 3.4,
-      "ratio": 0.3904761904761905,
+      "ratio": 0.36283185840707965,
+      "duration": {
+        "en": "3 yr 5 mo",
+        "sv": "3 år 5 mån"
+      }
+    },
+    {
+      "id": "redux",
+      "label": {
+        "en": "Redux",
+        "sv": "Redux"
+      },
+      "icon": "redux",
+      "category": "frontend",
+      "tier": "core",
+      "rank": 18,
+      "months": 41,
+      "years": 3.4,
+      "ratio": 0.36283185840707965,
       "duration": {
         "en": "3 yr 5 mo",
         "sv": "3 år 5 mån"
@@ -1799,30 +1835,12 @@
       "category": "devops",
       "tier": "also",
       "rank": 1000,
-      "months": 38,
-      "years": 3.2,
-      "ratio": 0.3619047619047619,
+      "months": 40,
+      "years": 3.3,
+      "ratio": 0.35398230088495575,
       "duration": {
-        "en": "3 yr 2 mo",
-        "sv": "3 år 2 mån"
-      }
-    },
-    {
-      "id": "express",
-      "label": {
-        "en": "Express",
-        "sv": "Express"
-      },
-      "icon": "express",
-      "category": "backend",
-      "tier": "also",
-      "rank": 1000,
-      "months": 38,
-      "years": 3.2,
-      "ratio": 0.3619047619047619,
-      "duration": {
-        "en": "3 yr 2 mo",
-        "sv": "3 år 2 mån"
+        "en": "3 yr 4 mo",
+        "sv": "3 år 4 mån"
       }
     },
     {
@@ -1835,30 +1853,12 @@
       "category": "data",
       "tier": "also",
       "rank": 1000,
-      "months": 38,
-      "years": 3.2,
-      "ratio": 0.3619047619047619,
+      "months": 40,
+      "years": 3.3,
+      "ratio": 0.35398230088495575,
       "duration": {
-        "en": "3 yr 2 mo",
-        "sv": "3 år 2 mån"
-      }
-    },
-    {
-      "id": "redux",
-      "label": {
-        "en": "Redux",
-        "sv": "Redux"
-      },
-      "icon": "redux",
-      "category": "frontend",
-      "tier": "core",
-      "rank": 18,
-      "months": 38,
-      "years": 3.2,
-      "ratio": 0.3619047619047619,
-      "duration": {
-        "en": "3 yr 2 mo",
-        "sv": "3 år 2 mån"
+        "en": "3 yr 4 mo",
+        "sv": "3 år 4 mån"
       }
     },
     {
@@ -1871,12 +1871,12 @@
       "category": "devops",
       "tier": "also",
       "rank": 1000,
-      "months": 35,
-      "years": 2.9,
-      "ratio": 0.3333333333333333,
+      "months": 37,
+      "years": 3.1,
+      "ratio": 0.3274336283185841,
       "duration": {
-        "en": "2 yr 11 mo",
-        "sv": "2 år 11 mån"
+        "en": "3 yr 1 mo",
+        "sv": "3 år 1 mån"
       }
     },
     {
@@ -1889,12 +1889,12 @@
       "category": "frontend",
       "tier": "also",
       "rank": 1000,
-      "months": 34,
-      "years": 2.8,
-      "ratio": 0.3238095238095238,
+      "months": 37,
+      "years": 3.1,
+      "ratio": 0.3274336283185841,
       "duration": {
-        "en": "2 yr 10 mo",
-        "sv": "2 år 10 mån"
+        "en": "3 yr 1 mo",
+        "sv": "3 år 1 mån"
       }
     },
     {
@@ -1907,30 +1907,12 @@
       "category": "tooling",
       "tier": "also",
       "rank": 1000,
-      "months": 30,
-      "years": 2.5,
-      "ratio": 0.2857142857142857,
+      "months": 33,
+      "years": 2.8,
+      "ratio": 0.2920353982300885,
       "duration": {
-        "en": "2 yr 6 mo",
-        "sv": "2 år 6 mån"
-      }
-    },
-    {
-      "id": "java",
-      "label": {
-        "en": "Java",
-        "sv": "Java"
-      },
-      "icon": "openjdk",
-      "category": "language",
-      "tier": "also",
-      "rank": 1000,
-      "months": 24,
-      "years": 2,
-      "ratio": 0.22857142857142856,
-      "duration": {
-        "en": "2 years",
-        "sv": "2 år"
+        "en": "2 yr 9 mo",
+        "sv": "2 år 9 mån"
       }
     },
     {
@@ -1943,12 +1925,30 @@
       "category": "devops",
       "tier": "core",
       "rank": 25,
-      "months": 23,
-      "years": 1.9,
-      "ratio": 0.21904761904761905,
+      "months": 26,
+      "years": 2.2,
+      "ratio": 0.23008849557522124,
       "duration": {
-        "en": "1 yr 11 mo",
-        "sv": "1 år 11 mån"
+        "en": "2 yr 2 mo",
+        "sv": "2 år 2 mån"
+      }
+    },
+    {
+      "id": "java",
+      "label": {
+        "en": "Java",
+        "sv": "Java"
+      },
+      "icon": "openjdk",
+      "category": "language",
+      "tier": "also",
+      "rank": 1000,
+      "months": 26,
+      "years": 2.2,
+      "ratio": 0.23008849557522124,
+      "duration": {
+        "en": "2 yr 2 mo",
+        "sv": "2 år 2 mån"
       }
     },
     {
@@ -1961,12 +1961,12 @@
       "category": "data",
       "tier": "also",
       "rank": 1000,
-      "months": 23,
-      "years": 1.9,
-      "ratio": 0.21904761904761905,
+      "months": 26,
+      "years": 2.2,
+      "ratio": 0.23008849557522124,
       "duration": {
-        "en": "1 yr 11 mo",
-        "sv": "1 år 11 mån"
+        "en": "2 yr 2 mo",
+        "sv": "2 år 2 mån"
       }
     },
     {
@@ -1979,12 +1979,12 @@
       "category": "data",
       "tier": "core",
       "rank": 9,
-      "months": 23,
-      "years": 1.9,
-      "ratio": 0.21904761904761905,
+      "months": 25,
+      "years": 2.1,
+      "ratio": 0.22123893805309736,
       "duration": {
-        "en": "1 yr 11 mo",
-        "sv": "1 år 11 mån"
+        "en": "2 yr 1 mo",
+        "sv": "2 år 1 mån"
       }
     },
     {
@@ -1997,12 +1997,12 @@
       "category": "devops",
       "tier": "also",
       "rank": 1000,
-      "months": 23,
-      "years": 1.9,
-      "ratio": 0.21904761904761905,
+      "months": 25,
+      "years": 2.1,
+      "ratio": 0.22123893805309736,
       "duration": {
-        "en": "1 yr 11 mo",
-        "sv": "1 år 11 mån"
+        "en": "2 yr 1 mo",
+        "sv": "2 år 1 mån"
       }
     },
     {
@@ -2015,48 +2015,12 @@
       "category": "cloud",
       "tier": "core",
       "rank": 23,
-      "months": 22,
-      "years": 1.8,
-      "ratio": 0.20952380952380953,
+      "months": 24,
+      "years": 2,
+      "ratio": 0.21238938053097345,
       "duration": {
-        "en": "1 yr 10 mo",
-        "sv": "1 år 10 mån"
-      }
-    },
-    {
-      "id": "linked-data",
-      "label": {
-        "en": "Linked Data",
-        "sv": "Länkade data"
-      },
-      "icon": null,
-      "category": "data",
-      "tier": "also",
-      "rank": 1000,
-      "months": 21,
-      "years": 1.8,
-      "ratio": 0.2,
-      "duration": {
-        "en": "1 yr 9 mo",
-        "sv": "1 år 9 mån"
-      }
-    },
-    {
-      "id": "angularjs",
-      "label": {
-        "en": "AngularJS",
-        "sv": "AngularJS"
-      },
-      "icon": "angular",
-      "category": "frontend",
-      "tier": "also",
-      "rank": 1000,
-      "months": 20,
-      "years": 1.7,
-      "ratio": 0.19047619047619047,
-      "duration": {
-        "en": "1 yr 8 mo",
-        "sv": "1 år 8 mån"
+        "en": "2 years",
+        "sv": "2 år"
       }
     },
     {
@@ -2069,9 +2033,63 @@
       "category": "frontend",
       "tier": "core",
       "rank": 28,
+      "months": 23,
+      "years": 1.9,
+      "ratio": 0.20353982300884957,
+      "duration": {
+        "en": "1 yr 11 mo",
+        "sv": "1 år 11 mån"
+      }
+    },
+    {
+      "id": "linked-data",
+      "label": {
+        "en": "Linked Data",
+        "sv": "Länkade data"
+      },
+      "icon": null,
+      "category": "data",
+      "tier": "also",
+      "rank": 1000,
+      "months": 23,
+      "years": 1.9,
+      "ratio": 0.20353982300884957,
+      "duration": {
+        "en": "1 yr 11 mo",
+        "sv": "1 år 11 mån"
+      }
+    },
+    {
+      "id": "angularjs",
+      "label": {
+        "en": "AngularJS",
+        "sv": "AngularJS"
+      },
+      "icon": "angular",
+      "category": "frontend",
+      "tier": "also",
+      "rank": 1000,
+      "months": 22,
+      "years": 1.8,
+      "ratio": 0.19469026548672566,
+      "duration": {
+        "en": "1 yr 10 mo",
+        "sv": "1 år 10 mån"
+      }
+    },
+    {
+      "id": "microservices",
+      "label": {
+        "en": "Microservices",
+        "sv": "Mikrotjänster"
+      },
+      "icon": null,
+      "category": "architecture",
+      "tier": "core",
+      "rank": 16,
       "months": 20,
       "years": 1.7,
-      "ratio": 0.19047619047619047,
+      "ratio": 0.17699115044247787,
       "duration": {
         "en": "1 yr 8 mo",
         "sv": "1 år 8 mån"
@@ -2087,12 +2105,12 @@
       "category": "quality",
       "tier": "also",
       "rank": 1000,
-      "months": 19,
-      "years": 1.6,
-      "ratio": 0.18095238095238095,
+      "months": 20,
+      "years": 1.7,
+      "ratio": 0.17699115044247787,
       "duration": {
-        "en": "1 yr 7 mo",
-        "sv": "1 år 7 mån"
+        "en": "1 yr 8 mo",
+        "sv": "1 år 8 mån"
       }
     },
     {
@@ -2105,12 +2123,12 @@
       "category": "backend",
       "tier": "also",
       "rank": 1000,
-      "months": 19,
-      "years": 1.6,
-      "ratio": 0.18095238095238095,
+      "months": 20,
+      "years": 1.7,
+      "ratio": 0.17699115044247787,
       "duration": {
-        "en": "1 yr 7 mo",
-        "sv": "1 år 7 mån"
+        "en": "1 yr 8 mo",
+        "sv": "1 år 8 mån"
       }
     },
     {
@@ -2123,12 +2141,12 @@
       "category": "quality",
       "tier": "also",
       "rank": 1000,
-      "months": 16,
-      "years": 1.3,
-      "ratio": 0.1523809523809524,
+      "months": 17,
+      "years": 1.4,
+      "ratio": 0.1504424778761062,
       "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
+        "en": "1 yr 5 mo",
+        "sv": "1 år 5 mån"
       }
     },
     {
@@ -2141,12 +2159,12 @@
       "category": "data",
       "tier": "also",
       "rank": 1000,
-      "months": 16,
-      "years": 1.3,
-      "ratio": 0.1523809523809524,
+      "months": 17,
+      "years": 1.4,
+      "ratio": 0.1504424778761062,
       "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
+        "en": "1 yr 5 mo",
+        "sv": "1 år 5 mån"
       }
     },
     {
@@ -2159,12 +2177,12 @@
       "category": "data",
       "tier": "core",
       "rank": 27,
-      "months": 16,
-      "years": 1.3,
-      "ratio": 0.1523809523809524,
+      "months": 17,
+      "years": 1.4,
+      "ratio": 0.1504424778761062,
       "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
+        "en": "1 yr 5 mo",
+        "sv": "1 år 5 mån"
       }
     },
     {
@@ -2177,12 +2195,12 @@
       "category": "tooling",
       "tier": "also",
       "rank": 1000,
-      "months": 16,
-      "years": 1.3,
-      "ratio": 0.1523809523809524,
+      "months": 17,
+      "years": 1.4,
+      "ratio": 0.1504424778761062,
       "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
+        "en": "1 yr 5 mo",
+        "sv": "1 år 5 mån"
       }
     },
     {
@@ -2195,12 +2213,12 @@
       "category": "backend",
       "tier": "also",
       "rank": 1000,
-      "months": 16,
-      "years": 1.3,
-      "ratio": 0.1523809523809524,
+      "months": 17,
+      "years": 1.4,
+      "ratio": 0.1504424778761062,
       "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
+        "en": "1 yr 5 mo",
+        "sv": "1 år 5 mån"
       }
     },
     {
@@ -2213,30 +2231,12 @@
       "category": "data",
       "tier": "also",
       "rank": 1000,
-      "months": 16,
-      "years": 1.3,
-      "ratio": 0.1523809523809524,
+      "months": 17,
+      "years": 1.4,
+      "ratio": 0.1504424778761062,
       "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
-      }
-    },
-    {
-      "id": "microservices",
-      "label": {
-        "en": "Microservices",
-        "sv": "Mikrotjänster"
-      },
-      "icon": null,
-      "category": "architecture",
-      "tier": "core",
-      "rank": 16,
-      "months": 16,
-      "years": 1.3,
-      "ratio": 0.1523809523809524,
-      "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
+        "en": "1 yr 5 mo",
+        "sv": "1 år 5 mån"
       }
     },
     {
@@ -2249,12 +2249,12 @@
       "category": "frontend",
       "tier": "also",
       "rank": 1000,
-      "months": 16,
-      "years": 1.3,
-      "ratio": 0.1523809523809524,
+      "months": 17,
+      "years": 1.4,
+      "ratio": 0.1504424778761062,
       "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
+        "en": "1 yr 5 mo",
+        "sv": "1 år 5 mån"
       }
     },
     {
@@ -2267,12 +2267,12 @@
       "category": "frontend",
       "tier": "also",
       "rank": 1000,
-      "months": 16,
-      "years": 1.3,
-      "ratio": 0.1523809523809524,
+      "months": 17,
+      "years": 1.4,
+      "ratio": 0.1504424778761062,
       "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
+        "en": "1 yr 5 mo",
+        "sv": "1 år 5 mån"
       }
     },
     {
@@ -2285,12 +2285,12 @@
       "category": "data",
       "tier": "also",
       "rank": 1000,
-      "months": 16,
-      "years": 1.3,
-      "ratio": 0.1523809523809524,
+      "months": 17,
+      "years": 1.4,
+      "ratio": 0.1504424778761062,
       "duration": {
-        "en": "1 yr 4 mo",
-        "sv": "1 år 4 mån"
+        "en": "1 yr 5 mo",
+        "sv": "1 år 5 mån"
       }
     },
     {
@@ -2303,12 +2303,12 @@
       "category": "backend",
       "tier": "also",
       "rank": 1000,
-      "months": 12,
-      "years": 1,
-      "ratio": 0.11428571428571428,
+      "months": 13,
+      "years": 1.1,
+      "ratio": 0.11504424778761062,
       "duration": {
-        "en": "1 year",
-        "sv": "1 år"
+        "en": "1 yr 1 mo",
+        "sv": "1 år 1 mån"
       }
     },
     {
@@ -2321,12 +2321,12 @@
       "category": "language",
       "tier": "also",
       "rank": 1000,
-      "months": 12,
-      "years": 1,
-      "ratio": 0.11428571428571428,
+      "months": 13,
+      "years": 1.1,
+      "ratio": 0.11504424778761062,
       "duration": {
-        "en": "1 year",
-        "sv": "1 år"
+        "en": "1 yr 1 mo",
+        "sv": "1 år 1 mån"
       }
     },
     {
@@ -2339,12 +2339,12 @@
       "category": "platform",
       "tier": "also",
       "rank": 1000,
-      "months": 12,
-      "years": 1,
-      "ratio": 0.11428571428571428,
+      "months": 13,
+      "years": 1.1,
+      "ratio": 0.11504424778761062,
       "duration": {
-        "en": "1 year",
-        "sv": "1 år"
+        "en": "1 yr 1 mo",
+        "sv": "1 år 1 mån"
       }
     },
     {
@@ -2357,12 +2357,12 @@
       "category": "platform",
       "tier": "also",
       "rank": 1000,
-      "months": 12,
-      "years": 1,
-      "ratio": 0.11428571428571428,
+      "months": 13,
+      "years": 1.1,
+      "ratio": 0.11504424778761062,
       "duration": {
-        "en": "1 year",
-        "sv": "1 år"
+        "en": "1 yr 1 mo",
+        "sv": "1 år 1 mån"
       }
     },
     {
@@ -2375,12 +2375,12 @@
       "category": "data",
       "tier": "also",
       "rank": 1000,
-      "months": 12,
-      "years": 1,
-      "ratio": 0.11428571428571428,
+      "months": 13,
+      "years": 1.1,
+      "ratio": 0.11504424778761062,
       "duration": {
-        "en": "1 year",
-        "sv": "1 år"
+        "en": "1 yr 1 mo",
+        "sv": "1 år 1 mån"
       }
     },
     {
@@ -2393,12 +2393,12 @@
       "category": "platform",
       "tier": "also",
       "rank": 1000,
-      "months": 9,
-      "years": 0.8,
-      "ratio": 0.08571428571428572,
+      "months": 11,
+      "years": 0.9,
+      "ratio": 0.09734513274336283,
       "duration": {
-        "en": "9 months",
-        "sv": "9 mån"
+        "en": "11 months",
+        "sv": "11 mån"
       }
     },
     {
@@ -2411,12 +2411,12 @@
       "category": "platform",
       "tier": "also",
       "rank": 1000,
-      "months": 8,
-      "years": 0.7,
-      "ratio": 0.0761904761904762,
+      "months": 10,
+      "years": 0.8,
+      "ratio": 0.08849557522123894,
       "duration": {
-        "en": "8 months",
-        "sv": "8 mån"
+        "en": "10 months",
+        "sv": "10 mån"
       }
     },
     {
@@ -2429,156 +2429,12 @@
       "category": "language",
       "tier": "also",
       "rank": 1000,
-      "months": 8,
-      "years": 0.7,
-      "ratio": 0.0761904761904762,
+      "months": 10,
+      "years": 0.8,
+      "ratio": 0.08849557522123894,
       "duration": {
-        "en": "8 months",
-        "sv": "8 mån"
-      }
-    },
-    {
-      "id": "jsonld",
-      "label": {
-        "en": "JSON-LD",
-        "sv": "JSON-LD"
-      },
-      "icon": null,
-      "category": "data",
-      "tier": "also",
-      "rank": 1000,
-      "months": 5,
-      "years": 0.4,
-      "ratio": 0.047619047619047616,
-      "duration": {
-        "en": "5 months",
-        "sv": "5 mån"
-      }
-    },
-    {
-      "id": "owl",
-      "label": {
-        "en": "OWL",
-        "sv": "OWL"
-      },
-      "icon": null,
-      "category": "data",
-      "tier": "also",
-      "rank": 1000,
-      "months": 5,
-      "years": 0.4,
-      "ratio": 0.047619047619047616,
-      "duration": {
-        "en": "5 months",
-        "sv": "5 mån"
-      }
-    },
-    {
-      "id": "rdf",
-      "label": {
-        "en": "RDF",
-        "sv": "RDF"
-      },
-      "icon": null,
-      "category": "data",
-      "tier": "also",
-      "rank": 1000,
-      "months": 5,
-      "years": 0.4,
-      "ratio": 0.047619047619047616,
-      "duration": {
-        "en": "5 months",
-        "sv": "5 mån"
-      }
-    },
-    {
-      "id": "sparql",
-      "label": {
-        "en": "SPARQL",
-        "sv": "SPARQL"
-      },
-      "icon": null,
-      "category": "data",
-      "tier": "also",
-      "rank": 1000,
-      "months": 5,
-      "years": 0.4,
-      "ratio": 0.047619047619047616,
-      "duration": {
-        "en": "5 months",
-        "sv": "5 mån"
-      }
-    },
-    {
-      "id": "argo-cd",
-      "label": {
-        "en": "Argo CD",
-        "sv": "Argo CD"
-      },
-      "icon": "argo",
-      "category": "devops",
-      "tier": "also",
-      "rank": 1000,
-      "months": 4,
-      "years": 0.3,
-      "ratio": 0.0380952380952381,
-      "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
-      }
-    },
-    {
-      "id": "cursor",
-      "label": {
-        "en": "Cursor",
-        "sv": "Cursor"
-      },
-      "icon": "cursor",
-      "category": "tooling",
-      "tier": "core",
-      "rank": 14,
-      "months": 4,
-      "years": 0.3,
-      "ratio": 0.0380952380952381,
-      "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
-      }
-    },
-    {
-      "id": "eks",
-      "label": {
-        "en": "Amazon EKS",
-        "sv": "Amazon EKS"
-      },
-      "icon": "amazoneks",
-      "category": "cloud",
-      "tier": "core",
-      "rank": 24,
-      "months": 4,
-      "years": 0.3,
-      "ratio": 0.0380952380952381,
-      "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
-      }
-    },
-    {
-      "id": "facebook-api",
-      "label": {
-        "en": "Facebook Graph API",
-        "sv": "Facebook Graph API"
-      },
-      "icon": "facebook",
-      "category": "backend",
-      "tier": "also",
-      "rank": 1000,
-      "months": 4,
-      "years": 0.3,
-      "ratio": 0.0380952380952381,
-      "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
+        "en": "10 months",
+        "sv": "10 mån"
       }
     },
     {
@@ -2591,12 +2447,156 @@
       "category": "devops",
       "tier": "core",
       "rank": 13,
-      "months": 4,
-      "years": 0.3,
-      "ratio": 0.0380952380952381,
+      "months": 6,
+      "years": 0.5,
+      "ratio": 0.05309734513274336,
       "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
+        "en": "6 months",
+        "sv": "6 mån"
+      }
+    },
+    {
+      "id": "jsonld",
+      "label": {
+        "en": "JSON-LD",
+        "sv": "JSON-LD"
+      },
+      "icon": null,
+      "category": "data",
+      "tier": "also",
+      "rank": 1000,
+      "months": 6,
+      "years": 0.5,
+      "ratio": 0.05309734513274336,
+      "duration": {
+        "en": "6 months",
+        "sv": "6 mån"
+      }
+    },
+    {
+      "id": "owl",
+      "label": {
+        "en": "OWL",
+        "sv": "OWL"
+      },
+      "icon": null,
+      "category": "data",
+      "tier": "also",
+      "rank": 1000,
+      "months": 6,
+      "years": 0.5,
+      "ratio": 0.05309734513274336,
+      "duration": {
+        "en": "6 months",
+        "sv": "6 mån"
+      }
+    },
+    {
+      "id": "rdf",
+      "label": {
+        "en": "RDF",
+        "sv": "RDF"
+      },
+      "icon": null,
+      "category": "data",
+      "tier": "also",
+      "rank": 1000,
+      "months": 6,
+      "years": 0.5,
+      "ratio": 0.05309734513274336,
+      "duration": {
+        "en": "6 months",
+        "sv": "6 mån"
+      }
+    },
+    {
+      "id": "sparql",
+      "label": {
+        "en": "SPARQL",
+        "sv": "SPARQL"
+      },
+      "icon": null,
+      "category": "data",
+      "tier": "also",
+      "rank": 1000,
+      "months": 6,
+      "years": 0.5,
+      "ratio": 0.05309734513274336,
+      "duration": {
+        "en": "6 months",
+        "sv": "6 mån"
+      }
+    },
+    {
+      "id": "argo-cd",
+      "label": {
+        "en": "Argo CD",
+        "sv": "Argo CD"
+      },
+      "icon": "argo",
+      "category": "devops",
+      "tier": "also",
+      "rank": 1000,
+      "months": 5,
+      "years": 0.4,
+      "ratio": 0.04424778761061947,
+      "duration": {
+        "en": "5 months",
+        "sv": "5 mån"
+      }
+    },
+    {
+      "id": "cursor",
+      "label": {
+        "en": "Cursor",
+        "sv": "Cursor"
+      },
+      "icon": "cursor",
+      "category": "tooling",
+      "tier": "core",
+      "rank": 14,
+      "months": 5,
+      "years": 0.4,
+      "ratio": 0.04424778761061947,
+      "duration": {
+        "en": "5 months",
+        "sv": "5 mån"
+      }
+    },
+    {
+      "id": "eks",
+      "label": {
+        "en": "Amazon EKS",
+        "sv": "Amazon EKS"
+      },
+      "icon": "amazoneks",
+      "category": "cloud",
+      "tier": "core",
+      "rank": 24,
+      "months": 5,
+      "years": 0.4,
+      "ratio": 0.04424778761061947,
+      "duration": {
+        "en": "5 months",
+        "sv": "5 mån"
+      }
+    },
+    {
+      "id": "facebook-api",
+      "label": {
+        "en": "Facebook Graph API",
+        "sv": "Facebook Graph API"
+      },
+      "icon": "facebook",
+      "category": "backend",
+      "tier": "also",
+      "rank": 1000,
+      "months": 5,
+      "years": 0.4,
+      "ratio": 0.04424778761061947,
+      "duration": {
+        "en": "5 months",
+        "sv": "5 mån"
       }
     },
     {
@@ -2609,12 +2609,12 @@
       "category": "devops",
       "tier": "core",
       "rank": 26,
-      "months": 4,
-      "years": 0.3,
-      "ratio": 0.0380952380952381,
+      "months": 5,
+      "years": 0.4,
+      "ratio": 0.04424778761061947,
       "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
+        "en": "5 months",
+        "sv": "5 mån"
       }
     },
     {
@@ -2627,12 +2627,12 @@
       "category": "data",
       "tier": "core",
       "rank": 19,
-      "months": 4,
-      "years": 0.3,
-      "ratio": 0.0380952380952381,
+      "months": 5,
+      "years": 0.4,
+      "ratio": 0.04424778761061947,
       "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
+        "en": "5 months",
+        "sv": "5 mån"
       }
     },
     {
@@ -2645,12 +2645,12 @@
       "category": "devops",
       "tier": "core",
       "rank": 12,
-      "months": 4,
-      "years": 0.3,
-      "ratio": 0.0380952380952381,
+      "months": 5,
+      "years": 0.4,
+      "ratio": 0.04424778761061947,
       "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
+        "en": "5 months",
+        "sv": "5 mån"
       }
     },
     {
@@ -2663,12 +2663,12 @@
       "category": "cloud",
       "tier": "core",
       "rank": 29,
-      "months": 4,
-      "years": 0.3,
-      "ratio": 0.0380952380952381,
+      "months": 5,
+      "years": 0.4,
+      "ratio": 0.04424778761061947,
       "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
+        "en": "5 months",
+        "sv": "5 mån"
       }
     },
     {
@@ -2681,12 +2681,12 @@
       "category": "quality",
       "tier": "also",
       "rank": 1000,
-      "months": 4,
-      "years": 0.3,
-      "ratio": 0.0380952380952381,
+      "months": 5,
+      "years": 0.4,
+      "ratio": 0.04424778761061947,
       "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
+        "en": "5 months",
+        "sv": "5 mån"
       }
     },
     {
@@ -2699,12 +2699,12 @@
       "category": "data",
       "tier": "also",
       "rank": 1000,
-      "months": 4,
-      "years": 0.3,
-      "ratio": 0.0380952380952381,
+      "months": 5,
+      "years": 0.4,
+      "ratio": 0.04424778761061947,
       "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
+        "en": "5 months",
+        "sv": "5 mån"
       }
     },
     {
@@ -2717,12 +2717,12 @@
       "category": "cloud",
       "tier": "also",
       "rank": 1000,
-      "months": 4,
-      "years": 0.3,
-      "ratio": 0.0380952380952381,
+      "months": 5,
+      "years": 0.4,
+      "ratio": 0.04424778761061947,
       "duration": {
-        "en": "4 months",
-        "sv": "4 mån"
+        "en": "5 months",
+        "sv": "5 mån"
       }
     },
     {
@@ -2735,12 +2735,12 @@
       "category": "tooling",
       "tier": "core",
       "rank": 21,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2753,12 +2753,12 @@
       "category": "data",
       "tier": "also",
       "rank": 1000,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2771,12 +2771,12 @@
       "category": "cloud",
       "tier": "core",
       "rank": 30,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2789,12 +2789,12 @@
       "category": "tooling",
       "tier": "core",
       "rank": 15,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2807,12 +2807,12 @@
       "category": "cloud",
       "tier": "core",
       "rank": 31,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2825,12 +2825,12 @@
       "category": "cloud",
       "tier": "core",
       "rank": 32,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2843,12 +2843,12 @@
       "category": "language",
       "tier": "also",
       "rank": 1000,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2861,12 +2861,12 @@
       "category": "tooling",
       "tier": "also",
       "rank": 1000,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2879,12 +2879,12 @@
       "category": "tooling",
       "tier": "also",
       "rank": 1000,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2897,12 +2897,12 @@
       "category": "tooling",
       "tier": "core",
       "rank": 22,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2915,12 +2915,12 @@
       "category": "frontend",
       "tier": "also",
       "rank": 1000,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2933,12 +2933,12 @@
       "category": "tooling",
       "tier": "core",
       "rank": 20,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2951,12 +2951,12 @@
       "category": "frontend",
       "tier": "also",
       "rank": 1000,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2969,12 +2969,12 @@
       "category": "language",
       "tier": "also",
       "rank": 1000,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -2987,12 +2987,12 @@
       "category": "quality",
       "tier": "also",
       "rank": 1000,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -3005,12 +3005,12 @@
       "category": "language",
       "tier": "also",
       "rank": 1000,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -3023,12 +3023,12 @@
       "category": "devops",
       "tier": "also",
       "rank": 1000,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -3041,12 +3041,12 @@
       "category": "tooling",
       "tier": "also",
       "rank": 1000,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -3059,12 +3059,12 @@
       "category": "frontend",
       "tier": "also",
       "rank": 1000,
-      "months": 3,
+      "months": 4,
       "years": 0.3,
-      "ratio": 0.02857142857142857,
+      "ratio": 0.035398230088495575,
       "duration": {
-        "en": "3 months",
-        "sv": "3 mån"
+        "en": "4 months",
+        "sv": "4 mån"
       }
     },
     {
@@ -3077,12 +3077,12 @@
       "category": "quality",
       "tier": "also",
       "rank": 1000,
-      "months": 1,
-      "years": 0.1,
-      "ratio": 0.009523809523809525,
+      "months": 2,
+      "years": 0.2,
+      "ratio": 0.017699115044247787,
       "duration": {
-        "en": "1 month",
-        "sv": "1 mån"
+        "en": "2 months",
+        "sv": "2 mån"
       }
     },
     {
@@ -3095,12 +3095,12 @@
       "category": "frontend",
       "tier": "also",
       "rank": 1000,
-      "months": 1,
-      "years": 0.1,
-      "ratio": 0.009523809523809525,
+      "months": 2,
+      "years": 0.2,
+      "ratio": 0.017699115044247787,
       "duration": {
-        "en": "1 month",
-        "sv": "1 mån"
+        "en": "2 months",
+        "sv": "2 mån"
       }
     },
     {
@@ -3113,12 +3113,12 @@
       "category": "frontend",
       "tier": "also",
       "rank": 1000,
-      "months": 1,
-      "years": 0.1,
-      "ratio": 0.009523809523809525,
+      "months": 2,
+      "years": 0.2,
+      "ratio": 0.017699115044247787,
       "duration": {
-        "en": "1 month",
-        "sv": "1 mån"
+        "en": "2 months",
+        "sv": "2 mån"
       }
     },
     {
@@ -3131,12 +3131,12 @@
       "category": "frontend",
       "tier": "also",
       "rank": 1000,
-      "months": 1,
-      "years": 0.1,
-      "ratio": 0.009523809523809525,
+      "months": 2,
+      "years": 0.2,
+      "ratio": 0.017699115044247787,
       "duration": {
-        "en": "1 month",
-        "sv": "1 mån"
+        "en": "2 months",
+        "sv": "2 mån"
       }
     }
   ],

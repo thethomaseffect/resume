@@ -28,7 +28,8 @@ export function monthsBetween(start: string, endInclusive: string): number {
   if (!start || !endInclusive) return 0;
   const [sy, sm] = start.split('-').map(Number);
   const [ey, em] = endInclusive.split('-').map(Number);
-  return Math.max(0, (ey - sy) * 12 + (em - sm));
+  // Inclusive of both start and end months (Dec–Jan = 2).
+  return Math.max(0, (ey - sy) * 12 + (em - sm) + 1);
 }
 
 export function formatDuration(months: number, language: Language): string {

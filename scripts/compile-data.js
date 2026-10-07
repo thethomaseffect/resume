@@ -20,7 +20,8 @@ function monthsBetween(start, endInclusive) {
   const from = parseYearMonth(start);
   const to = parseYearMonth(endInclusive);
   if (!from || !to) return 0;
-  return Math.max(0, (to.year - from.year) * 12 + (to.month - from.month));
+  // Inclusive of both start and end months (Dec–Jan = 2).
+  return Math.max(0, (to.year - from.year) * 12 + (to.month - from.month) + 1);
 }
 
 function formatDuration(months, language) {
