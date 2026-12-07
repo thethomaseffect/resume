@@ -48,19 +48,16 @@ Tillgänglig omgående i Stockholm för tillsvidareanställning och visstidsavta
 
 ### en
 
-I have been living in Sweden for 4 years now, though I do not consider my Swedish to be at an acceptable level for working so I am only interested in roles where only English is sufficient. My work ethic is that I like to work fast and deliver solutions that are high quality without being over-designed in a team where everyone aspires to be the best they can. My ideal position is one where I can give my absolute all towards my craft while maintaining a healthy work/life balance. I have experience leading teams, so if there is a situation where the response is time sensitive and nobody else is stepping up I am willing to take charge. This should give a good idea of if I am a good cultural fit for your company.
+I have been living in Sweden for nearly 5 years now, though I do not consider my Swedish to be at an acceptable level for working so I am only interested in roles where only English is sufficient. My work ethic is that I like to work fast and deliver solutions that are high quality without being over- designed in a team where everyone aspires to be the best they can. My ideal position is one where I can give my absolute all towards my craft while maintaining a healthy work/life balance. I have experience leading teams, so if there is a situation where the response is time sensitive and nobody else is stepping up I am willing to take charge. This should give a good idea of if I am a good cultural fit for your company.
 
-I'm interested in on-prem roles in Stockholm primarily, both fixed-term contracts and permanent positions. I am also willing to relocate temporarily for fixed-term contracts assuming the employer is willing to cover the necessary costs and arrangements involved.
+Currently I reside in Stockholm, 30 minutes from the city centre, but I'm interested in on-prem roles across the country, both fixed-term contracts and permanent positions. I am open to moving to the Netherlands, but would require relocation assistance. I am available ASAP.
 
-I am available ASAP. Outside of work I like to write fiction, attend various book clubs and play boardgames.
 
 ### sv
 
-Jag har bott i Sverige i 4 år nu, men jag anser inte att min svenska är på en acceptabel nivå för att arbeta, så jag är bara intresserad av roller där enbart engelska räcker. Min arbetsetik är att jag gillar att arbeta snabbt och leverera lösningar som är högkvalitativa utan att vara överdesignade, i ett team där alla strävar efter att vara så bra de kan. Min ideala tjänst är en där jag kan ge allt till mitt hantverk och samtidigt behålla en hälsosam balans mellan arbete och fritid. Jag har erfarenhet av att leda team, så om det uppstår en tidskritisk situation och ingen annan tar täten är jag beredd att ta kommandot. Detta bör ge en god bild av om jag är en bra kulturell matchning för ert företag.
+Jag har bott i Sverige i snart fem år. Då jag inte anser att min svenska är på en tillräckligt god nivå för att arbeta på språket, söker jag mig enbart till roller där engelska är det enda som krävs. Min inställning till arbete är att jag föredrar ett högt tempo och att leverera högkvalitativa lösningar – utan att de för den sakens skull blir överarbetade – i ett team där alla strävar efter att prestera på topp. I min ideala roll kan jag satsa helhjärtat på mitt hantverk, samtidigt som jag upprätthåller en sund balans mellan arbete och fritid. Jag har erfarenhet av att leda team; om en situation kräver snabba åtgärder och ingen annan tar initiativet, kliver jag gärna fram och tar ledningen. Detta ger förhoppningsvis en bild av huruvida jag skulle passa in i er företagskultur.
 
-Jag är främst intresserad av on-prem-roller i Stockholm, både visstidsavtal och tillsvidareanställningar. Jag är också villig att flytta tillfälligt för visstidsavtal, förutsatt att arbetsgivaren täcker de nödvändiga kostnaderna och arrangemangen.
-
-Jag är tillgänglig omgående. Utanför arbetet tycker jag om att skriva fiktion, gå på olika bokklubbar och spela brädspel.
+Jag bor för närvarande i Stockholm, 30 minuter från stadskärnan, men är öppen för tjänster på plats (on-site) var som helst i landet – både tidsbegränsade anställningar och tillsvidaretjänster. Jag är även öppen för att flytta till Nederländerna, förutsatt att det finns stöd för flytten. Jag kan tillträda omgående.
 
 # workRights.citizenship
 
